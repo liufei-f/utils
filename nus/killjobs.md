@@ -1,0 +1,1 @@
+for i in $(seq 13589177 13589226); do qdel ${i}.pbs101; done
